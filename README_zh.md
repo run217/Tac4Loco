@@ -4,6 +4,8 @@
 
 Tac4Loco 在 MuJoCo 中训练 Unitree G1 利用足底压力和本体感知跟踪速度指令。项目使用 mjlab 运行仿真，使用 RSL-RL 训练策略。
 
+论文链接：[Tac4Loco](https://arxiv.org/abs/2608.15766)
+
 ![从左到右依次为坡面前进、穿越障碍和跨越 V 形沟。](doc/slope-obstacles-vtrench.gif)
 
 从左到右依次为坡面前进、穿越障碍和跨越 V 形沟。
