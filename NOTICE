@@ -1,0 +1,31 @@
+Tac4Loco
+
+Tac4Loco's original code and modifications are licensed under the Apache
+License, Version 2.0 (see LICENCE). Third-party materials retain their
+applicable licenses and notices.
+
+Unitree RL Mjlab and mjlab
+The G1 model configuration, velocity task and training code build on
+Unitree RL Mjlab (https://github.com/unitreerobotics/unitree_rl_mjlab).
+Tac4Loco adds plantar pressure sensing, a pressure-aware policy and
+three-stage mixed-terrain training. The upstream Apache license is
+reproduced in doc/license/unitree-rl-mjlab-license, including its notice:
+Copyright 2024 The Isaac Lab Project Developers
+
+The simulation framework is mjlab (https://github.com/mujocolab/mjlab).
+Its Apache license and notice are retained in doc/license/mjlab-license:
+Copyright 2025, The mjlab Developers
+
+G1 model and meshes
+The base G1 MJCF (src/assets/robots/unitree_g1/xmls/g1.xml) comes from
+Unitree RL Mjlab. Tac4Loco's g1_perceptive.xml adapts that model for
+foot pressure sensing. The STL meshes in the adjacent assets/ directory
+match Unitree Robotics' G1 meshes in unitree_ros at revision
+157ff950351e5f535e03c5d85a16b7d594b3dbcc. They retain their BSD 3-Clause
+license; see doc/license/unitree-g1-mesh-license for its full terms.
+https://github.com/unitreerobotics/unitree_ros/tree/157ff950351e5f535e03c5d85a16b7d594b3dbcc/robots
+
+RSL-RL
+The PPO training stack and the base class for Tac4Loco's pressure-aware
+policy are provided by RSL-RL (https://github.com/leggedrobotics/rsl_rl).
+See doc/license/rsl-rl-license for the dependency's BSD 3-Clause terms.
