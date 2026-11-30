@@ -4,7 +4,7 @@
 
 Tac4Loco trains the Unitree G1 to follow velocity commands using plantar pressure and proprioception in MuJoCo. It uses mjlab for simulation and RSL-RL for training.
 
-The related paper has been submitted for RA-L [Paper link](https://arxiv.org/abs/2608.15766).
+The related paper: [Paper link](https://arxiv.org/abs/2608.15766).
 
 ![From left to right: walking forward on a slope, traversing obstacles, and crossing a V-shaped trench.](doc/slope-obstacles-vtrench.gif)
 
